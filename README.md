@@ -1,16 +1,27 @@
-# ready_lms_app
+# Ready LMS App
 
-A new Flutter project.
+This is a Flutter project with Splash, Onboarding, Role selection, Signup, Login, OTP, and Success screens.
 
-## Getting Started
+## Screenshots
 
-This project is a starting point for a Flutter application.
+### Splash Screen
+![Splash Screen](assets/images/splash.png)
 
-A few resources to get you started if this is your first Flutter project:
+### Onboarding Screens
+![Onboarding 1](assets/images/onboarding.png)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Role Selection
+![Role](assets/images/role.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Signup Screen
+![Signup](assets/images/signupOption.png)
+![Signup](assets/images/signupview.png)
+
+### Login Screen
+![Login](assets/images/login%20view.png) 
+
+### Signup OTP Screen
+![Login](assets/images/otpview.png)
+
+### Signup Success Screen
+![Login](assets/images/successview.png) 

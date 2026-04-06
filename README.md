@@ -6,24 +6,25 @@ This is a Flutter project featuring **Splash, Onboarding, Role Selection, Signup
 
 ## Screenshots
 
-### Splash Screen
+### Splash Screen & Onboarding Screens
+<div style="display:flex; gap:10px;">
 <img src="assets/images/splash.png" alt="Splash Screen" width="300"/>
-
-### Onboarding Screens
 <img src="assets/images/onboarding.png" alt="Onboarding Screen" width="300"/>
+</div>
 
-### Role Selection
+### Role Selection & Login Screen
+<div style="display:flex; gap:10px;">
 <img src="assets/images/role.png" alt="Role Selection Screen" width="300"/>
+<img src="assets/images/login%20view.png" alt="Login Screen" width="300"/>
+</div>
 
 ### Signup Screen
-<img src="assets/images/signupOption.png" alt="Signup Option Screen" width="300"/>
-<img src="assets/images/signupview.png" alt="Signup Form Screen" width="300"/>
+<div style="display:flex; gap:10px;">
+  <img src="assets/images/signupOption.png" alt="Signup Option" width="200"/>
+  <img src="assets/images/signupview.png" alt="Signup View" width="200"/>
+</div>
 
-### Login Screen
-<img src="assets/images/login%20view.png" alt="Login Screen" width="300"/>
-
-### OTP Verification Screen
+### OTP Verification & signup success Screen
+<div style="display:flex; gap:10px;">
 <img src="assets/images/otpview.png" alt="OTP Screen" width="300"/>
-
-### Signup Success Screen
-<img src="assets/images/successview.png" alt="Success Screen" width="300"/>
+<img src="assets/images/successview.png" alt="Success Screen" width="300"/></div>

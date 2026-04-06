@@ -28,3 +28,8 @@ This is a Flutter project featuring **Splash, Onboarding, Role Selection, Signup
 <div style="display:flex; gap:10px;">
 <img src="assets/images/otpview.png" alt="OTP Screen" width="300"/>
 <img src="assets/images/successview.png" alt="Success Screen" width="300"/></div>
+
+## Home Screen
+<div style="display:flex; gap:10px;">
+<img src="assets/images/home.png" alt="Home Screen" width="300"/>
+</div>

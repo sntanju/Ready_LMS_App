@@ -1,27 +1,29 @@
 # Ready LMS App
 
-This is a Flutter project with Splash, Onboarding, Role selection, Signup, Login, OTP, and Success screens.
+This is a Flutter project featuring **Splash, Onboarding, Role Selection, Signup, Login, OTP, and Success screens**.
+
+---
 
 ## Screenshots
 
 ### Splash Screen
-![Splash Screen](assets/images/splash.png)
+<img src="assets/images/splash.png" alt="Splash Screen" width="300"/>
 
 ### Onboarding Screens
-![Onboarding 1](assets/images/onboarding.png)
+<img src="assets/images/onboarding.png" alt="Onboarding Screen" width="300"/>
 
 ### Role Selection
-![Role](assets/images/role.png)
+<img src="assets/images/role.png" alt="Role Selection Screen" width="300"/>
 
 ### Signup Screen
-![Signup](assets/images/signupOption.png)
-![Signup](assets/images/signupview.png)
+<img src="assets/images/signupOption.png" alt="Signup Option Screen" width="300"/>
+<img src="assets/images/signupview.png" alt="Signup Form Screen" width="300"/>
 
 ### Login Screen
-![Login](assets/images/login%20view.png) 
+<img src="assets/images/login%20view.png" alt="Login Screen" width="300"/>
 
-### Signup OTP Screen
-![Login](assets/images/otpview.png)
+### OTP Verification Screen
+<img src="assets/images/otpview.png" alt="OTP Screen" width="300"/>
 
 ### Signup Success Screen
-![Login](assets/images/successview.png) 
+<img src="assets/images/successview.png" alt="Success Screen" width="300"/>
